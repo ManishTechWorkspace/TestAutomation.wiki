@@ -1,0 +1,1 @@
+Here publish reference guide for Agile team test strategies ## 
